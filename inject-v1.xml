@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<PropertyList>
+  <generic>
+    <!-- INPUT: Receive position data on port 5501 -->
+    <input>
+      <line_separator>newline</line_separator>
+      <var_separator>,</var_separator>
+      
+      <chunk>
+        <name>altitude</name>
+        <type>double</type>
+        <format>%.1f</format>
+        <node>/position/altitude-ft</node>
+      </chunk>
+      
+      <chunk>
+        <name>latitude</name>
+        <type>double</type>
+        <format>%.7f</format>
+        <node>/position/latitude-deg</node>
+      </chunk>
+      
+      <chunk>
+        <name>longitude</name>
+        <type>double</type>
+        <format>%.7f</format>
+        <node>/position/longitude-deg</node>
+      </chunk>
+
+      <chunk>
+        <name>roll</name>
+        <type>double</type>
+        <format>%.1f</format>
+        <node>/orientation/roll-deg</node>
+      </chunk>
+      
+      <chunk>
+        <name>pitch</name>
+        <type>double</type>
+        <format>%.1f</format>
+        <node>/orientation/pitch-deg</node>
+      </chunk>
+
+      <chunk>
+        <name>heading</name>
+        <type>double</type>
+        <format>%.1f</format>
+        <node>/orientation/heading-deg</node>
+      </chunk>
+    </input>
+    
+    <!-- OUTPUT: Send telemetry on port 5500 -->
+    <output>
+    <!-- Reserved -->  
+    </output>
+  </generic>
+</PropertyList>
